@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+
+    <title>Agenda Campo</title>
+    <link rel="icon" href="./imagem/logo.png">
+  </head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-light fixed-top navbar-transparente">
+      <div class="container-fluid">
+        <a href="agendamento.html" class="navbar-brand mb-0">
+          <img src="./imagem/prefeitura.png" width="110" alt="Prefeitura de Araras">
+        </a>
+    
+        <div class="w-100 text-center"> 
+          <a href="agendamento.html" class="navbar-brand d-inline-block"> 
+            <img src="./imagem/logo.png" width="45" alt="Logo">
+            <img src="./imagens/nome.png" width="300" alt="Agenda Campo">
+          </a>
+        </div>
+    
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent" data-controls="navbarContent" aria-expanded="false" aria-label="Togglenavigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link text-white" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="agendamento.html">Agendamento</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="https://araras.sp.gov.br/secretarias/15">Suporte</a></li>
+          <li class="nav-item mt-2 mt-md-0ml-md-3">
+            <button class="btn btn-primary" id="loginBtn" type="button">Login</button>
+          </li>
+          </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+<div class="custom-modal-overlay" id="loginModal">
+        <div class="custom-modal">
+          <h2>Login</h2>
+            <form id="loginForm">
+              <input type="text" placeholder="Usuário" required>
+              <input type="password" placeholder="Senha" required>
+              <button type="submit">Entrar</button>
+            </form>
+        </div>
+      </div>
+
+      
+
+    <script>
+        const loginBtn = document.getElementById('loginBtn');
+        const loginModal = document.getElementById('loginModal');
+        const loginForm = document.getElementById('loginForm');
+      
+        // abre o modal ao clicar no botão Login
+        loginBtn.addEventListener('click', () => {
+          loginModal.style.display = 'flex';
+        });
+      
+        // fecha ao clicar fora do modal
+        loginModal.addEventListener('click', (e) => {
+          if (e.target === loginModal) loginModal.style.display = 'none';
+        });
+      
+        // comportamento ao enviar o formulário
+        loginForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          alert('Login enviado!');
+          loginModal.style.display = 'none';
+        });
+      </script>
+      <h4 class="card-title1">Agende já seu Espaço Esportivo:</h4>
+
+     <div class="container mt-1 ">
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card1.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">
+                  Avenida Antônio Prado, nº 940
+                </h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">13h às 22h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+                <a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card2.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">
+                  Rua José Bonifácio, nº 57
+                </h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">10h às 23h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+                  <a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card3.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Rua das Palmeiras, nº 182</h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">9h às 22h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+                  <a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card4.png" class="card-img-top " alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Alameda Vale Verde, nº 325</h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">8h às 21h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+                  <a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> <div class="row row-cols-1 row-cols-md-3 g-4 mt-5">
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card1.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Camp Nou</h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">13h às 22h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+                  <a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card2.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Santiago Barnabé</h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">10h às 23h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+<a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card3.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Alianz Area</h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">9h às 22h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+<a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="./imagem/card4.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">San Çiro</h5>
+                <p class="card-text">Reserve seu espaço esportivo com praticidade e conforto para jogos, treinos e eventos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">8h às 21h</small>
+                <div class="d-flex justify-content-end align-items-center" style="gap: 15px;">
+<a href="https://wa.me/5519971078328?text=Olá,%20gostaria%20de%20fazer%20um%20agendamento" class="btn btn-primary text-white" target="_blank">Agendar</a>                </div>
+              </div>
+            </div>
+          </div>
+        </div> </div> <footer class="footer-fullwidth">
+  <div class="footer-inner">
+    <div class="footer-logo-col">
+      <img src="./imagem/logo.png" alt="Logo" class="footer-logo">
+    </div>
+
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul class="footer-links">
+        <li><a href="#">Sobre</a></li>
+        
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Comunidades</h4>
+      <ul class="footer-links">
+      <li><a href="javascript:void(0)" id="devBtn">Desenvolvedores</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links úteis</h4>
+      <ul class="footer-links">
+        <li><a href="https://araras.sp.gov.br/secretarias">Ajuda</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <small>© 2025 — Agenda Campo. Todos os direitos reservados.</small>
+  </div>
+  <div class="custom-modal-overlay" id="devModal">
+  <div class="custom-modal" style="max-width: 600px; width: 90%;">
+    <h2 class="mb-4">Desenvolvedores</h2>
+    
+    <div class="d-flex justify-content-center flex-wrap" style="gap: 30px;">
+      
+      <div class="text-center">
+        <img src="./imagens/alisson.jpeg" alt="Foto Dev 1" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 1</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Alisson Murinelli </p>
+      </div>
+
+      <div class="text-center">
+        <img src="./imagens/du.jpeg" alt="Foto Dev 2" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 2</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Eduardo Ferreira</p>
+      </div>
+
+      <div class="text-center">
+        <img src="./imagens/gabriel.jpeg" alt="Foto Dev 3" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 3</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Gabriel Aparecido</p>
+      </div>
+      <div class="text-center">
+        <img src="./imagens/alexandre.jpeg" alt="Foto Dev 4" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 4</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Alexandre Skruchinski</p>
+      </div>
+      <div class="text-center">
+        <img src="./imagens/lidia.jpeg" alt="Foto Dev 5" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 5</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Lidia Oliveira</p>
+      </div>
+
+    </div>
+    
+    <button class="btn btn-secondary mt-4" id="closeDevBtn">Fechar</button>
+  </div>
+</div>
+</footer>
+</body>
+  </html>
+
+
+      <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+  </body>
+  <script>
+
+    // Lógica do Modal de Desenvolvedores
+const devBtn = document.getElementById('devBtn');
+const devModal = document.getElementById('devModal');
+const closeDevBtn = document.getElementById('closeDevBtn');
+
+// Abre o modal ao clicar no link do rodapé
+devBtn.addEventListener('click', () => {
+  devModal.style.display = 'flex';
+});
+
+// Fecha ao clicar no botão "Fechar"
+closeDevBtn.addEventListener('click', () => {
+  devModal.style.display = 'none';
+});
+
+// Fecha ao clicar fora da caixinha branca (no fundo escuro)
+devModal.addEventListener('click', (e) => {
+  if (e.target === devModal) {
+    devModal.style.display = 'none';
+  }
+});
+  </script>
+</html>

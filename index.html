@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css">
+
+    <link rel="stylesheet" type="text/css" href="css/estilo2.css">
+
+    <title>Agenda Campo</title>
+    <link rel="icon" href="./imagens/logo.png">
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-md navbar-light fixed-top navbar-transparente">
+      <div class="container-fluid">
+    
+        <!-- LOGO PREFEITURA -->
+        <a href="index.html" class="navbar-brand mb-0">
+          <img src="./imagens/prefeitura.png" width="110" alt="Prefeitura de Araras">
+        </a>
+    
+        <!-- LOGO CENTRAL (Logo + Nome) -->
+        <div class="w-100 text-center">
+          <a href="index.html" class="navbar-brand d-inline-block">
+            <img src="./imagens/logo.png" width="45" alt="Logo">
+            <img src="./imagens/nome.png" width="300" alt="Agenda Campo">
+          </a>
+        </div>
+    
+        <!-- BOTÃO MOBILE -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent"
+          aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <!-- LINKS -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+          <ul class="navbar-nav">
+    
+            <li class="nav-item"><a class="nav-link text-white" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="agendamento.html">Agendamento</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="https://araras.sp.gov.br/secretarias/15">Suporte</a></li>
+    
+            <li class="nav-item mt-2 mt-md-0 ml-md-3">
+              <button class="btn btn-primary" id="loginBtn" type="button">Login</button>
+            </li>
+    
+          </ul>
+        </div>
+    
+      </div>
+    </nav>
+    
+<div class="custom-modal-overlay" id="loginModal">
+      <div class="custom-modal">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <input type="text" placeholder="Usuário" required>
+          <input type="password" placeholder="Senha" required>
+          <button type="submit">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      const loginBtn = document.getElementById('loginBtn');
+      const loginModal = document.getElementById('loginModal');
+      const loginForm = document.getElementById('loginForm');
+      loginBtn.addEventListener('click', () => loginModal.style.display = 'flex');
+      loginModal.addEventListener('click', e => { if (e.target === loginModal) loginModal.style.display = 'none'; });
+      loginForm.addEventListener('submit', e => {
+        e.preventDefault();
+        alert('Login enviado!');
+        loginModal.style.display = 'none';
+      });
+    </script>
+
+    <section id="sobre" class="mt-5 pt-5 position-relative">
+
+  <div class="container">
+    <div class="row align-items-center flex-nowrap">
+
+      
+      <div class="col-md-6 mb-5 mb-md-0">
+        <h2 class="titulo">O que é o Agenda Campo</h2>
+        <p class="descricao">
+          O Agenda Campo é uma plataforma criada para facilitar o uso de quadras e campos esportivos pela comunidade. Aqui, qualquer pessoa pode reservar um horário com antecedência, garantindo organização, evitando conflitos e tornando o espaço público mais acessível e bem aproveitado por todos.
+        </p>
+        <a href="agendamento.html" class="btn-agendamento">Agendar agora</a>
+
+        <div class="carrossel-container mt-4">
+          <div id="carouselExample" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="./imagens/card1.png" class="d-block w-100" alt="Imagem 1">
+              </div>
+              <div class="carousel-item">
+                <img src="./imagens/card2.png" class="d-block w-100" alt="Imagem 2">
+              </div>
+              <div class="carousel-item">
+                <img src="./imagens/card3.png" class="d-block w-100" alt="Imagem 3">
+              </div>
+              <div class="carousel-item">
+                <img src="./imagens/card4.png" class="d-block w-100" alt="Imagem 4">
+              </div>
+            </div>
+
+            <a class="carousel-control-prev simple-arrow" href="#carouselExample" role="button" data-slide="prev">
+              <span class="arrow-text">‹</span>
+            </a>
+            <a class="carousel-control-next simple-arrow" href="#carouselExample" role="button" data-slide="next">
+              <span class="arrow-text">›</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  
+</section>
+
+<img src="./imagens/homem_relogio.png" class="img-fluid img-canto" alt="Homem olhando relógio">
+<footer class="footer-fullwidth">
+  <div class="footer-inner">
+    <div class="footer-logo-col">
+      <img src="./imagens/logo.png" alt="Logo" class="footer-logo">
+    </div>
+
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul class="footer-links">
+        <li><a href="#">Sobre</a></li>
+       
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Comunidades</h4>
+      <ul class="footer-links">
+       <li><a href="javascript:void(0)" id="devBtn">Desenvolvedores</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links úteis</h4>
+      <ul class="footer-links">
+        <li><a href="https://araras.sp.gov.br/secretarias">Ajuda</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <small>© 2025 — Agenda Campo. Todos os direitos reservados.</small>
+  </div>
+  <div class="custom-modal-overlay" id="devModal">
+  <div class="custom-modal" style="max-width: 600px; width: 90%;">
+    <h2 class="mb-4">Desenvolvedores</h2>
+    
+    <div class="d-flex justify-content-center flex-wrap" style="gap: 30px;">
+      
+      <div class="text-center">
+        <img src="./imagens/alisson.jpeg" alt="Foto Dev 1" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 1</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Alisson Murinelli </p>
+      </div>
+
+      <div class="text-center">
+        <img src="./imagens/du.jpeg" alt="Foto Dev 2" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 2</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Eduardo Ferreira</p>
+      </div>
+
+      <div class="text-center">
+        <img src="./imagens/gabriel.jpeg" alt="Foto Dev 3" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 3</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Gabriel Aparecido</p>
+      </div>
+      <div class="text-center">
+        <img src="./imagens/alexandre.jpeg" alt="Foto Dev 4" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 4</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Alexandre Skruchinski</p>
+      </div>
+      <div class="text-center">
+        <img src="./imagens/lidia.jpeg" alt="Foto Dev 5" 
+             style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff; margin-bottom: 10px;">
+        <h5 style="margin: 0; font-weight: bold;">Nome do Dev 5</h5>
+        <p class="text-muted" style="font-size: 0.9rem;">Lidia Oliveira</p>
+      </div>
+
+    </div>
+    
+    <button class="btn btn-secondary mt-4" id="closeDevBtn">Fechar</button>
+  </div>
+</div>
+</footer>
+</body>
+
+
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+  </body>
+  <script>
+
+    // Lógica do Modal de Desenvolvedores
+const devBtn = document.getElementById('devBtn');
+const devModal = document.getElementById('devModal');
+const closeDevBtn = document.getElementById('closeDevBtn');
+
+// Abre o modal ao clicar no link do rodapé
+devBtn.addEventListener('click', () => {
+  devModal.style.display = 'flex';
+});
+
+// Fecha ao clicar no botão "Fechar"
+closeDevBtn.addEventListener('click', () => {
+  devModal.style.display = 'none';
+});
+
+// Fecha ao clicar fora da caixinha branca (no fundo escuro)
+devModal.addEventListener('click', (e) => {
+  if (e.target === devModal) {
+    devModal.style.display = 'none';
+  }
+});
+  </script>
+</html>
